@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отчет о стажировке: Chadly.app | Teslatec</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/white.min.css">
+    <style>
+        :root {
+            --primary-color: #2AABEE;
+            --secondary-color: #2c3e50;
+        }
+
+        /* Оптимизация размеров для гарантированного попадания в экран */
+        .reveal {
+            font-size: 28px;
+        }
+
+        .reveal h1 {
+            font-size: 1.6em;
+            font-weight: 700;
+            margin-bottom: 0.3em;
+        }
+
+        .reveal h2 {
+            font-size: 1.3em;
+            color: var(--secondary-color);
+            margin-bottom: 0.4em;
+        }
+
+        .reveal h3 {
+            color: var(--primary-color);
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .reveal p,
+        .reveal li {
+            font-size: 0.75em;
+            line-height: 1.5;
+        }
+
+        .accent {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .big-number {
+            font-size: 2.2em;
+            font-weight: 800;
+            color: var(--primary-color);
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .flex-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 25px;
+            text-align: left;
+        }
+
+        .flex-col {
+            flex: 1;
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .funnel {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .funnel-step {
+            width: 85%;
+            padding: 10px;
+            background: var(--secondary-color);
+            color: white;
+            border-radius: 6px;
+            font-size: 0.75em;
+            text-align: center;
+        }
+
+        .funnel-step:nth-child(2) {
+            width: 65%;
+            background: #34495e;
+        }
+
+        .funnel-step:nth-child(3) {
+            width: 45%;
+            background: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .reveal ul {
+            margin-left: 20px;
+        }
+
+        .reveal .slides section {
+            text-align: left;
+        }
+
+        .reveal .slides section.centered {
+            text-align: center;
+        }
+
+        .highlight-box {
+            background: var(--primary-color);
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Слайд 1: Титульный -->
+            <section class="centered">
+                <h3>Отчет о стажировке</h3>
+                <h1>Запуск внутреннего стартапа<br><span class="accent">Chadly.app</span></h1>
+                <p style="margin-top: 30px; font-size: 0.9em; color: #555; line-height: 1.6;">
+                    <strong>VAELLING</strong><br>
+                    Продуктовый менеджер (стажер)<br>
+                    Компания: <strong>Teslatec</strong> | Программа: <strong>Сбер 21</strong><br>
+                    Декабрь 2026
+                </p>
+            </section>
+
+            <!-- Слайд 2: Контекст -->
+            <section>
+                <h2>Контекст: Компания и Команда</h2>
+                <div class="flex-row">
+                    <div class="flex-col">
+                        <h4>🏢 Teslatec</h4>
+                        <ul>
+                            <li>Контрактная разработка ПО и электроники</li>
+                            <li>Новое подразделение внутренних стартапов</li>
+                            <li>Культура: гибкая, инженерная, Scrum/Kanban</li>
+                        </ul>
+                    </div>
+                    <div class="flex-col">
+                        <h4>👥 Моя команда</h4>
+                        <ul>
+                            <li>Продакт-менеджер (я)</li>
+                            <li>Наставник: Марина (ведущий аналитик)</li>
+                            <li>Разработчики + дизайнер (аутсорс)</li>
+                        </ul>
+                        <p><strong>Инструменты:</strong> Jira, Figma, Excel, Lovable</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Слайд 3: Проблема и Решение -->
+            <section>
+                <h2>Продукт: <span class="accent">Chadly.app</span></h2>
+                <p style="font-size: 0.75em; margin-bottom: 15px;">Платформа для автоматизации рекламных сделок в
+                    Telegram</p>
+                <div class="flex-row">
+                    <div class="flex-col" style="border-left-color: #e74c3c;">
+                        <h4>❌ Проблема рынка</h4>
+                        <ul>
+                            <li><strong>Рекламодатель:</strong> тратит недели на поиск, 50% кампаний проваливаются.</li>
+                            <li><strong>Блогер:</strong> тонет в спаме, не может масштабировать продажи.</li>
+                            <li>Рынок растет, но работает неэффективно и вручную.</li>
+                        </ul>
+                    </div>
+                    <div class="flex-col" style="border-left-color: #27ae60;">
+                        <h4>✅ Решение Chadly</h4>
+                        <ul>
+                            <li><strong>Единый кабинет:</strong> без лишних мессенджеров и Excel.</li>
+                            <li><strong>Рекламодатель:</strong> отфильтрованные каналы, отправка брифов в 1 клик.</li>
+                            <li><strong>Блогер:</strong> только релевантные заявки, формализованные договоры.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Слайд 4: Рынок и Монетизация -->
+            <section>
+                <h2>Рынок и Бизнес-модель</h2>
+                <div class="flex-row">
+                    <div style="flex: 1;">
+                        <h4>🎯 Воронка рынка (2024)</h4>
+                        <div class="funnel">
+                            <div class="funnel-step">TAM: Реклама в СНГ = 1,2 трлн ₽</div>
+                            <div class="funnel-step">SAM: Реклама в Telegram = 27 млрд ₽</div>
+                            <div class="funnel-step">SOM: Наш рынок на 1 год = 2 млн ₽</div>
+                        </div>
+                    </div>
+                    <div style="flex: 1;">
+                        <h4>💰 Двусторонняя монетизация</h4>
+                        <ul>
+                            <li><strong>Блогеры:</strong> 200 ₽/мес (низкий порог входа, захват малых блогов).</li>
+                            <li><strong>Рекламодатели:</strong> 10% со сделки (дешевле агентства).</li>
+                            <li><strong>Цель:</strong> 70% выручки от рекламодателей, 30% от блогеров.</li>
+                        </ul>
+                        <p style="font-size: 0.7em; color: #666; margin-top: 15px; font-style: italic;">Конкуренты
+                            (WOW-блогер, Telega.in) имеют высокую цену и порог входа от 1000 подписчиков.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Слайд 5: Мои задачи и Результаты -->
+            <section class="centered">
+                <h2>От идеи до первых пользователей</h2>
+                <div style="display: flex; justify-content: space-around; margin-top: 30px; gap: 20px;">
+                    <div style="flex: 1;">
+                        <div class="big-number">17</div>
+                        <p style="font-size: 0.75em;">Глубинных интервью (CustDev)<br><small>Подтвердили боли обеих
+                                сторон</small></p>
+                    </div>
+                    <div style="flex: 1;">
+                        <div class="big-number">1</div>
+                        <p style="font-size: 0.75em;">Работающий MVP<br><small>Собран на Lovable + Figma</small></p>
+                    </div>
+                    <div style="flex: 1;">
+                        <div class="big-number">5</div>
+                        <p style="font-size: 0.75em;">Первых блогеров<br><small>Привлечены вручную (первые
+                                продажи)</small></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Слайд 6: Статистика и Навыки -->
+            <section>
+                <h2>Статистика задач и Навыки</h2>
+                <div class="flex-row">
+                    <div class="flex-col">
+                        <h4>📊 Статистика за 3 месяца</h4>
+                        <ul>
+                            <li><strong>100%</strong> задач закрыто.</li>
+                            <li>Работа в парадигме <strong>проверки гипотез</strong>: подтвержденная или опровергнутая
+                                гипотеза = успешный результат, экономящий ресурсы.</li>
+                        </ul>
+                    </div>
+                    <div class="flex-col">
+                        <h4>🛠 Приобретенные навыки</h4>
+                        <ul>
+                            <li>Расчет unit-экономики и TAM/SAM/SOM</li>
+                            <li>Структурирование инсайтов из интервью</li>
+                            <li>Постановка ТЗ разработчикам и дизайнеру</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    💡 Ключевое преимущество: Мой 18-летний опыт в продажах и коммуникациях позволил выстроить
+                    доверительный диалог с респондентами и закрыть первые ручные продажи.
+                </div>
+            </section>
+
+            <!-- Слайд 7: Итоги -->
+            <section class="centered">
+                <h2>Итоги и мой вклад</h2>
+                <ul style="text-align: left; max-width: 800px; margin: 0 auto; font-size: 0.85em; line-height: 1.6;">
+                    <li>✅ Полное ведение продукта от абстрактной идеи до первых продаж.</li>
+                    <li>✅ Создан работающий MVP и валидирована бизнес-модель с понятной unit-экономикой.</li>
+                    <li>✅ Получены первые живые пользователи и обратная связь для развития.</li>
+                    <li>✅ Минимизированы риски компании при дальнейшем масштабировании.</li>
+                </ul>
+                <h3 style="margin-top: 40px; color: var(--secondary-color);">Спасибо за внимание!<br>Готов ответить на
+                    ваши вопросы.</h3>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            width: 1280,
+            height: 720,
+            margin: 0.08,
+            minScale: 0.2,
+            maxScale: 1.5,
+            hash: true,
+            slideNumber: 'c/t',
+            transition: 'slide',
+        });
+    </script>
+</body>
+
+</html>
